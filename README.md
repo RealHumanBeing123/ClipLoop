@@ -22,6 +22,8 @@ the install.
 - **Play the result** in the window, open it, or show it in its folder. It never overwrites: `clip.gif`, then `clip (2).gif`.
 - Phone videos that are turned sideways are handled. Dark mode: **View > Theme**.
 
+<img width="1920" height="1049" alt="CL" src="https://github.com/user-attachments/assets/7f90416d-02b2-41a8-8841-ffecb62db10c" />
+
 ## How to run it (Windows)
 
 1. Double-click `install_and_run.bat` the first time. It uses your Python 3.11 to 3.13 if you have one; otherwise it
